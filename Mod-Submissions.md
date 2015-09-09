@@ -14,4 +14,4 @@ Mod Submissions can be made my creating issues at https://github.com/TerraGaming
     * Addon 1
     * Addon 2
 
-The **Addons** and **Requires** sections can be left out if there are no requirements or notable dependencies.
+The **Addons** and **Requires** sections can be left out if there are no dependencies or notable addons.
