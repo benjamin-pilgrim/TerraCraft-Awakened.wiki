@@ -1,1 +1,1 @@
-[![Terra Gaming Network](http://core.terragaming.co.uk/common/img/logos/tgn-deafult.png)](http://www.terragaming.co.uk/)
+[Mod Submissions](https://github.com/TerraGamingNetwork/TerraCraft-Awakened/wiki/Mod-Submissions)
